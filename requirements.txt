@@ -1,0 +1,11 @@
+groq
+agno
+requests
+mcp
+ddgs
+openai
+dotenv
+pydantic
+wikipedia
+exa_py
+trafilatura
